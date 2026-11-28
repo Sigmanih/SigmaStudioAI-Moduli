@@ -2,12 +2,13 @@
 import React, { useState } from 'react';
 import MappaArgomenti from './MappaArgomenti';
 import KnowledgeNodeExplorer from './KnowledgeNodeExplorer';
-import { PieChart, Layers } from 'lucide-react';
+import LettoreLibri from './LettoreLibri';
+import { PieChart, Layers, BookOpen } from 'lucide-react';
 
 import TabHeader from '../../components/common/TabHeader';
 
 export default function KnowledgeModuleTab({ onOpenFile, openTab }) {
-  const [subView, setSubView] = useState('mappa'); // 'mappa' | 'nodes'
+  const [subView, setSubView] = useState('mappa'); // 'mappa' | 'nodes' | 'lettore'
 
   const knowledgeTabs = [
     {
@@ -23,6 +24,13 @@ export default function KnowledgeModuleTab({ onOpenFile, openTab }) {
       icon: Layers,
       active: subView === 'nodes',
       onClick: () => setSubView('nodes'),
+    },
+    {
+      id: 'lettore',
+      label: 'Lettore di libri e PDF',
+      icon: BookOpen,
+      active: subView === 'lettore',
+      onClick: () => setSubView('lettore'),
     },
   ];
 
@@ -72,11 +80,9 @@ export default function KnowledgeModuleTab({ onOpenFile, openTab }) {
 
       {/* Main Viewport */}
       <div style={{ flex: 1, minHeight: 0, overflow: 'hidden' }}>
-        {subView === 'mappa' ? (
-          <MappaArgomenti onOpenFile={onOpenFile} />
-        ) : (
-          <KnowledgeNodeExplorer />
-        )}
+        {subView === 'mappa' && <MappaArgomenti onOpenFile={onOpenFile} />}
+        {subView === 'nodes' && <KnowledgeNodeExplorer />}
+        {subView === 'lettore' && <LettoreLibri />}
       </div>
     </div>
   );

@@ -42,6 +42,12 @@ def register_routes(app=None) -> None:
     except Exception as e:
         log.warning(f'[sigma_knowledge] Avviso binding FastAPIHandlerAdapter: {e}')
 
+    # Il lettore di libri e PDF ha rotte FastAPI sue: un router, non l'adattatore storico.
+    if app is not None and hasattr(app, 'include_router'):
+        from .lettore.rotte import router as router_lettore
+        app.include_router(router_lettore, prefix='/api/lettore', tags=['Lettore'])
+        log.info('[sigma_knowledge] Rotte del lettore collegate su /api/lettore.')
+
 
 def register_mcp(mcp_hub) -> None:
     """Registra il server MCP di Argomenti & File Management nell'hub MCP del kernel."""
