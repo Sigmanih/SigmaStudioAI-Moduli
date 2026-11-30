@@ -1,6 +1,6 @@
-# Pianificazione, Roadmap & Task Audit — Sigma Studio Module
+# Pianificazione, Roadmap & Task Audit — SigmaStudioAI Module
 
-Modulo avanzato per la pianificazione, gestione delle milestone e audit trail di **Sigma Studio**.
+Modulo avanzato per la pianificazione, gestione delle milestone e audit trail di **SigmaStudioAI**.
 
 ## Funzionalità
 - 📅 **Calendario Attività**: Visualizzazione temporale delle scadenze e pianificazione
@@ -9,4 +9,4 @@ Modulo avanzato per la pianificazione, gestione delle milestone e audit trail di
 - 📌 **Pannello Flottante**: Widget ridimensionabile e trascinabile per gestione rapida dei task
 
 ## Installazione
-Dall'**Hub Moduli & Estensioni** di Sigma Studio → Installa "Pianificazione, Roadmap & Task Audit"
+Dall'**Hub Moduli & Estensioni** di SigmaStudioAI → Installa "Pianificazione, Roadmap & Task Audit"

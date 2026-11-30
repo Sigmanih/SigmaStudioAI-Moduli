@@ -1,6 +1,6 @@
-# Domotica & Home Assistant IoT — Sigma Studio Module
+# Domotica & Home Assistant IoT — SigmaStudioAI Module
 
-Modulo open-source isolato per l'integrazione con **Home Assistant** nel workspace Sigma Studio.
+Modulo open-source isolato per l'integrazione con **Home Assistant** nel workspace SigmaStudioAI.
 
 ## Funzionalità
 - 🏠 Controllo entità smart (luci, prese, termostati, sensori)
@@ -11,7 +11,7 @@ Modulo open-source isolato per l'integrazione con **Home Assistant** nel workspa
 
 ## Installazione
 
-Dal Hub Moduli & Estensioni di Sigma Studio → Tab "Repository Remoti" → Installa "Domotica & Home Assistant IoT"
+Dal Hub Moduli & Estensioni di SigmaStudioAI → Tab "Repository Remoti" → Installa "Domotica & Home Assistant IoT"
 
 ### Manuale (avanzata)
 
@@ -22,7 +22,7 @@ Dal Hub Moduli & Estensioni di Sigma Studio → Tab "Repository Remoti" → Inst
 
 ## Configurazione
 
-Nel pannello **Configurazione AI** di Sigma Studio, sezione "Domotica":
+Nel pannello **Configurazione AI** di SigmaStudioAI, sezione "Domotica":
 - `URL Home Assistant`: es. `http://homeassistant.local:8123`
 - `Token Long-Lived`: generabile da Profilo → Token di lunga durata in HA
 
@@ -43,4 +43,4 @@ Dal Hub Moduli → Moduli Installati → Disinstalla "Domotica & Home Assistant 
 
 ---
 
-Parte di [SigmaStudio-Moduli](https://github.com/Sigmanih/SigmaStudio-Moduli) — Open Source
+Parte di [SigmaStudioAI-Moduli](https://github.com/Sigmanih/SigmaStudioAI-Moduli) — Open Source

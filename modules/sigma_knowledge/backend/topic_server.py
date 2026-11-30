@@ -1,6 +1,6 @@
 # ==============================================================================
 # sigma_knowledge/backend/topic_server.py — Topic & File Creation MCP Server
-# Sigma Studio — Modulo Argomenti, Knowledge Graph & File Management
+# SigmaStudioAI — Modulo Argomenti, Knowledge Graph & File Management
 # ==============================================================================
 import os
 import re
@@ -329,7 +329,7 @@ class TopicMCPServer(BaseMCPServer):
         readme_path = os.path.join(target_dir, "00_introduzione.md")
         if not os.path.exists(readme_path):
             with open(readme_path, "w", encoding="utf-8") as f:
-                f.write(f"# {topic_name.replace('_', ' ').title()}\n\n{description or 'Argomento della Knowledge Base di Sigma Studio.'}\n")
+                f.write(f"# {topic_name.replace('_', ' ').title()}\n\n{description or 'Argomento della Knowledge Base di SigmaStudioAI.'}\n")
         try:
             meta = rebuild_modules_meta()
             return {"success": True, "topic": clean_slug, "folder": target_dir, "topics_count": len(meta.get("topics", {}))}

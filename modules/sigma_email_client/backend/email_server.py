@@ -70,7 +70,7 @@ class EmailMCPServer(BaseMCPServer):
         self.register_tool(
             name="send_email",
             description=("Spedisce una email di testo o HTML. Usala per report, notifiche di fine lavorazione "
-                         "e risposte. Il mittente è l'indirizzo configurato in Sigma Studio."),
+                         "e risposte. Il mittente è l'indirizzo configurato in SigmaStudioAI."),
             input_schema={
                 "type": "object",
                 "properties": {

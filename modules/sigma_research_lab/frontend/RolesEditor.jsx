@@ -39,7 +39,7 @@ export default function RolesEditor({ addToast }) {
     id: '',
     name: '',
     icon: '🤖',
-    system_prompt: 'Sei un agente specializzato per Sigma Studio.\nRispondi in italiano.',
+    system_prompt: 'Sei un agente specializzato per SigmaStudioAI.\nRispondi in italiano.',
     max_turns: 15,
   });
 

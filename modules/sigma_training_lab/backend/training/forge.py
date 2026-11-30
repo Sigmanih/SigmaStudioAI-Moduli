@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/forge.py — SLM Forge: modelli piccoli da zero
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Costruzione di Small Language Model partendo da zero.
 
@@ -254,7 +254,7 @@ EXPORT_FORMATS = [
 
 def _hf_get(path: str, params: dict, timeout: int = 15):
     url = f"{HF_API}/{path}?" + urllib.parse.urlencode(params)
-    request = urllib.request.Request(url, headers={"User-Agent": "SigmaStudio/7.0"})
+    request = urllib.request.Request(url, headers={"User-Agent": "SigmaStudioAI/7.0"})
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return json.loads(response.read().decode("utf-8"))
 

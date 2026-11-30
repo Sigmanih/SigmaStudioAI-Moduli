@@ -709,7 +709,7 @@ async def job_restore_fetch(self: EditorJobs, job: dict) -> dict:
     part = dest.with_name(dest.name + ".part")
 
     def download() -> None:
-        with requests.get(url, stream=True, timeout=60, headers={"User-Agent": "SigmaStudio/1.0"}) as r:
+        with requests.get(url, stream=True, timeout=60, headers={"User-Agent": "SigmaStudioAI/1.0"}) as r:
             r.raise_for_status()
             total = int(r.headers.get("Content-Length") or 0)
             got = 0

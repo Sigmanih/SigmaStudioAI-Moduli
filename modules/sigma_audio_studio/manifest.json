@@ -7,7 +7,7 @@
   "color": "#00f2fe",
   "tabType": "music",
   "description": "Modulo ufficiale open-source di streaming audio Hi-Fi con dirette radiofoniche FM nazionali (Mediaset, Rai, Gruppo 24 ORE, Kiss Kiss, Global UK), motore YouTube Live, lettore MP3 locale e generatore DSP 432Hz.",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "author": "Sigma Core Team",
   "license": "MIT",
   "tags": [

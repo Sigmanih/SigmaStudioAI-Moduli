@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Sigma Studio — Audio Studio & FM Radio Module Backend
+SigmaStudioAI — Audio Studio & FM Radio Module Backend
 Package entrypoint.
 """
 

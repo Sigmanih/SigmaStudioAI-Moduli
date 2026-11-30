@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/benchmarks.py — Official Model Benchmark & Evaluation Engine
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Motore di valutazione sui benchmark ufficiali:
 
@@ -1550,7 +1550,7 @@ def _compute_metrics(counts: dict, total_done: int, planned_total: int,
 # ==============================================================================
 # ESECUZIONE IN MODALITA' OGGETTIVA (SIGMAENGINE)
 # ==============================================================================
-# Un benchmark misura il checkpoint, non Sigma Studio. Tutto cio' che il
+# Un benchmark misura il checkpoint, non SigmaStudioAI. Tutto cio' che il
 # prodotto normalmente aggiunge — la persona, gli strumenti MCP, la memoria di
 # progetto, la ricetta di campionamento della famiglia — qui e' rumore che
 # sposta il punteggio e lo rende incomparabile con i numeri pubblicati per lo

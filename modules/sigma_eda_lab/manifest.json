@@ -5,7 +5,7 @@
   "category": "Progettazione hardware",
   "description": "Piazzamento ottimizzato dei componenti, dimensionamento delle piste secondo IPC-2221 e valutazione di una scheda, sopra il bridge MCP di EasyEDA Pro.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_eda_lab",
   "tags": [

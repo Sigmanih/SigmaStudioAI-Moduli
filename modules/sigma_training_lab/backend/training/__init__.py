@@ -1,5 +1,5 @@
 # core/training/__init__.py
-"""Training sub-package for Sigma Studio.
+"""Training sub-package for SigmaStudioAI.
 
 Exports all dataset, hardware, and job management functions for LLM training.
 """

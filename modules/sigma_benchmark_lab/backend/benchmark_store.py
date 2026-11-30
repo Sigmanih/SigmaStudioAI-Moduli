@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/benchmark_store.py — Persistenza dei risultati di benchmark
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Archivio su disco per gli esiti dei singoli quesiti di un run di benchmark.
 

@@ -18,7 +18,7 @@
   "sidebarCategory": "Studio Generativo & Agenti AI",
   "description": "Studio generativo multimodale: Text-to-Image (FLUX, SDXL), Img2Img, Inpainting, rimozione sfondo (SAM2/rembg), generazione 3D (Hunyuan3D, TripoSR), materiali PBR, rendering Blender headless, pipeline a nodi DAG e generazione video (Wan2.1, LTX-Video).",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_creative_lab",
   "tags": [
@@ -68,7 +68,7 @@
     {
       "version": "v1.0.0",
       "date": "2026-08-15",
-      "notes": "Initial release — extracted from Sigma Studio kernel. Full creative pipeline: T2I, 3D, video, PBR materials, node editor."
+      "notes": "Initial release — extracted from SigmaStudioAI kernel. Full creative pipeline: T2I, 3D, video, PBR materials, node editor."
     }
   ],
   "backend": {

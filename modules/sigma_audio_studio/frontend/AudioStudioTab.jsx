@@ -1,5 +1,5 @@
 // ==============================================================================
-// MusicTab.jsx — Sigma Studio Modern Audio & FM Radio Stream Deck v11.0
+// MusicTab.jsx — SigmaStudioAI Modern Audio & FM Radio Stream Deck v11.0
 // Clean Flat Architecture, Seamless Responsive Player Bar & Direct Stream Hub
 // ==============================================================================
 
@@ -424,7 +424,7 @@ export default function AudioStudioTab() {
               {currentTrack?.title || 'Seleziona una stazione'}
             </div>
             <div style={{ fontSize: '0.75rem', color: isLight ? '#64748b' : '#94a3b8', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
-              {currentTrack?.artist || 'Sigma Studio'}
+              {currentTrack?.artist || 'SigmaStudioAI'}
             </div>
           </div>
 

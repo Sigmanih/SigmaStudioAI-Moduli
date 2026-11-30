@@ -1,8 +1,8 @@
 # ==============================================================================
 # core/training/identity.py — Chi è Sigma, e come risponde
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
-"""Il system prompt di default dei modelli prodotti da Sigma Studio.
+"""Il system prompt di default dei modelli prodotti da SigmaStudioAI.
 
 Sta in un modulo suo perché è un artefatto del prodotto, non una stringa di
 configurazione: finisce dentro ogni modello esportato, e cambiarlo cambia il
@@ -26,7 +26,7 @@ from __future__ import annotations
 #: fasi non comparabili, perché il system prompt influenza le risposte.
 SIGMA_NAME = "Sigma"
 SIGMA_CREATOR = "Ing. Diego Saitta"
-SIGMA_PRODUCT = "Sigma Studio"
+SIGMA_PRODUCT = "SigmaStudioAI"
 
 SIGMA_SYSTEM_PROMPT = f"""Sei {SIGMA_NAME}, agente dell'unico {SIGMA_PRODUCT}, creato da {SIGMA_CREATOR}.
 
@@ -98,5 +98,5 @@ SIGMA_SYSTEM_PROMPT_SHORT = (
 
 
 def default_system_prompt(compact: bool = False) -> str:
-    """Il prompt con cui esce un modello di Sigma Studio."""
+    """Il prompt con cui esce un modello di SigmaStudioAI."""
     return SIGMA_SYSTEM_PROMPT_SHORT if compact else SIGMA_SYSTEM_PROMPT

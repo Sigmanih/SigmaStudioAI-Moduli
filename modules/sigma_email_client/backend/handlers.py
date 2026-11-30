@@ -48,7 +48,7 @@ def _demo_inbox_messages() -> List[Dict[str, Any]]:
             "id": "demo-1",
             "from": "Mario Rossi <mario.rossi@esempio.it>",
             "to": "tu@esempio.it",
-            "subject": "Aggiornamento progetto Sigma Studio",
+            "subject": "Aggiornamento progetto SigmaStudioAI",
             "date": "Mon, 02 Jun 2025 14:30:00 +0200",
             "snippet": "Ciao, ti scrivo per aggiornarti sullo stato del modulo Email Hub...",
             "unread": True,
@@ -66,9 +66,9 @@ def _demo_inbox_messages() -> List[Dict[str, Any]]:
         },
         {
             "id": "demo-3",
-            "from": "Sigma Studio <no-reply@sigma.studio>",
+            "from": "SigmaStudioAI <no-reply@sigma.studio>",
             "to": "tu@esempio.it",
-            "subject": "Benvenuto in Sigma Studio",
+            "subject": "Benvenuto in SigmaStudioAI",
             "date": "Sun, 01 Jun 2025 09:00:00 +0200",
             "snippet": "Grazie per aver attivato il tuo account...",
             "unread": False,
@@ -83,7 +83,7 @@ def _demo_message_body(msg_id: str) -> Dict[str, Any]:
             "id": "demo-1",
             "from": "Mario Rossi <mario.rossi@esempio.it>",
             "to": "tu@esempio.it",
-            "subject": "Aggiornamento progetto Sigma Studio",
+            "subject": "Aggiornamento progetto SigmaStudioAI",
             "date": "Mon, 02 Jun 2025 14:30:00 +0200",
             "body_html": "<p>Ciao,</p><p>ti scrivo per aggiornarti sullo stato del modulo Email Hub. Le rotte principali sono pronte e la UI sta prendendo forma.</p><p>Grazie,<br>Mario</p>",
             "attachments": [],
@@ -100,9 +100,9 @@ def _demo_message_body(msg_id: str) -> Dict[str, Any]:
         }
     return {
         "id": msg_id,
-        "from": "Sigma Studio <no-reply@sigma.studio>",
+        "from": "SigmaStudioAI <no-reply@sigma.studio>",
         "to": "tu@esempio.it",
-        "subject": "Benvenuto in Sigma Studio",
+        "subject": "Benvenuto in SigmaStudioAI",
         "date": "Sun, 01 Jun 2025 09:00:00 +0200",
         "body_html": "<p>Grazie per aver attivato il tuo account. Puoi iniziare a esplorare le funzionalità disponibili.</p>",
         "attachments": [],
@@ -358,7 +358,7 @@ async def ai_draft(request: Request):
                 )
             return {"status": "ok", "mode": "demo", "draft": draft, "action": action}
 
-        # In modalità live usa l'engine/chat di Sigma Studio se disponibile
+        # In modalità live usa l'engine/chat di SigmaStudioAI se disponibile
         try:
             from core.engine.chat import generate_text
             prompt = (
@@ -441,7 +441,7 @@ async def update_config(request: Request):
 
 
 def register_routes(app=None) -> None:
-    """Registra le rotte /api/email/* sull'app FastAPI di Sigma Studio."""
+    """Registra le rotte /api/email/* sull'app FastAPI di SigmaStudioAI."""
     if app is None:
         raise RuntimeError("register_routes richiede l'istanza FastAPI.")
     app.include_router(router, prefix="/api/email", tags=["Email"])

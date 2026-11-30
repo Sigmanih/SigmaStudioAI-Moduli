@@ -31,7 +31,7 @@ from pathlib import Path
 from core import paths as _paths
 from core.model_paths import project_root
 
-#: Radice dell'installazione di Sigma Studio.
+#: Radice dell'installazione di SigmaStudioAI.
 PROJECT_ROOT = Path(project_root())
 
 #: Radice del modulo Training Lab (contiene gradus/, training/, i manifest).

@@ -11,7 +11,7 @@
   "sidebarCategory": "Studio Generativo & Agenti AI",
   "description": "Musica strumentale locale con ACE-Step, preset lo-fi, ambient, piano neoclassico e cyber ambient, anteprime scaricabili, sintesi vocale e libreria delle voci.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_voice_studio",
   "tags": [

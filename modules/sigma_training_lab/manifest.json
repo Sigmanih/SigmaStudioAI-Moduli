@@ -11,7 +11,7 @@
   "sidebarCategory": "Infrastruttura & Sistema",
   "description": "Fine-tuning con Unsloth QLoRA, SLM Forge, Gradus FWE weight generator, esportazione GGUF e suite benchmark estesa.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_training_lab",
   "tags": [

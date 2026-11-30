@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/metrics.py — Storia delle metriche di un run e sua diagnosi
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Cosa sta succedendo davvero dentro un training, letto dal suo log.
 
@@ -174,7 +174,7 @@ def read_metric_history(log_path) -> list[dict]:
 #: ripreso scrive nello stesso file, quindi senza questo taglio la serie
 #: incollerebbe di fila run diversi: la loss "risalirebbe" di colpo al valore
 #: iniziale del giro nuovo, e tendenza e media direbbero il falso.
-RUN_HEADER = "===== Sigma Studio Training Lab ====="
+RUN_HEADER = "===== SigmaStudioAI Training Lab ====="
 
 
 def split_runs(log_path) -> list[list[dict]]:

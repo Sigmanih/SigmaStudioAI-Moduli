@@ -1,12 +1,12 @@
-# Argomenti, Knowledge Graph & File Creation MCP — Sigma Studio Module
+# Argomenti, Knowledge Graph & File Creation MCP — SigmaStudioAI Module
 
-Modulo modulare per la gestione completa di **Argomenti**, **Knowledge Graph**, **Nodi di Conoscenza** e **Tool MCP di Creazione File** in **Sigma Studio**.
+Modulo modulare per la gestione completa di **Argomenti**, **Knowledge Graph**, **Nodi di Conoscenza** e **Tool MCP di Creazione File** in **SigmaStudioAI**.
 
 ---
 
 ## 🎯 Architettura & Responsabilità
 
-Mentre il **Kernel Base di Sigma Studio** mantiene esclusivamente il **SigmaEngine** e la **Chat Pura ad altissime prestazioni**, il modulo `sigma_knowledge` fornisce tutti gli strumenti concettuali e di persistenza dei file su disco:
+Mentre il **Kernel Base di SigmaStudioAI** mantiene esclusivamente il **SigmaEngine** e la **Chat Pura ad altissime prestazioni**, il modulo `sigma_knowledge` fornisce tutti gli strumenti concettuali e di persistenza dei file su disco:
 
 1. **🛠️ Server MCP di Creazione & Gestione File (`TopicMCPServer`)**:
    - `create_file`: creazione sicura di file in sandbox `data/` con **validazione sintattica AST** per codice Python e **backup automatico**.
@@ -28,10 +28,10 @@ Mentre il **Kernel Base di Sigma Studio** mantiene esclusivamente il **SigmaEngi
 
 ## 🚀 Installazione
 
-Dall'**Hub Moduli & Estensioni** di Sigma Studio:
+Dall'**Hub Moduli & Estensioni** di SigmaStudioAI:
 1. Cerca il modulo **"Argomenti, Knowledge Graph & File Creation MCP"**
 2. Clicca su **Installa Modulo**
 
 ---
 
-Parte dell'ecosistema modulare [SigmaStudio-Moduli](https://github.com/Sigmanih/SigmaStudio-Moduli).
+Parte dell'ecosistema modulare [SigmaStudioAI-Moduli](https://github.com/Sigmanih/SigmaStudioAI-Moduli).

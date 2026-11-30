@@ -1,7 +1,7 @@
 # ==============================================================================
 # sigma_eda_lab/mcp_server.py — EDA Lab MCP Server
 # ==============================================================================
-"""I tool che Sigma Studio aggiunge a quelli di EasyEDA.
+"""I tool che SigmaStudioAI aggiunge a quelli di EasyEDA.
 
 EasyEDA espone le mani: leggi cosa c'e' sulla scheda, sposta un pezzo, traccia
 una pista, esporta i Gerber. Non espone nessuna decisione — dove vada messo un

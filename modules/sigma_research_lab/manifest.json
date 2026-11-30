@@ -11,7 +11,7 @@
   "sidebarCategory": "Studio Generativo & Agenti AI",
   "description": "Pianificatore DAG di swarm multi-agente, decomposizione automatica di obiettivi scientifici, feedback loop iterativo e self-healing dei task.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_research_lab",
   "tags": [
@@ -29,7 +29,7 @@
     {
       "version": "v1.0.0",
       "date": "2026-08-15",
-      "notes": "Initial release — extracted Pipelines Lab and Swarm DAG orchestration from Sigma Studio kernel."
+      "notes": "Initial release — extracted Pipelines Lab and Swarm DAG orchestration from SigmaStudioAI kernel."
     }
   ],
   "backend": {

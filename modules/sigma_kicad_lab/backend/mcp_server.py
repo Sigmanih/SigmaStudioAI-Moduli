@@ -1,7 +1,7 @@
 # ==============================================================================
 # sigma_kicad_lab/mcp_server.py — KiCad Lab MCP Server
 # ==============================================================================
-"""I tool con cui Sigma Studio lavora su un progetto KiCad.
+"""I tool con cui SigmaStudioAI lavora su un progetto KiCad.
 
 La differenza col vecchio EDA Lab e' che questi tool lavorano sui file: non
 c'e' un server esterno da collegare, nessun bridge MCP da scaldare, nessuna

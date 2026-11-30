@@ -1,7 +1,7 @@
 """Risoluzione e preparazione automatica del backbone AILO (decoder del generatore).
 
 L'upstream si aspetta una cartella `./ailo_backbone` creata a mano una volta con
-`scripts/prepare_ailo_backbone.py`. Due problemi dentro Sigma Studio:
+`scripts/prepare_ailo_backbone.py`. Due problemi dentro SigmaStudioAI:
 
   * il path e' relativo alla CWD, e i job del Training Lab girano nella propria
     cartella di lavoro: non troverebbero mai il backbone;
@@ -19,7 +19,7 @@ from pathlib import Path
 
 from .config import AILO_BACKBONE
 
-# Radice del progetto (Sigma Studio o repo Gradus standalone)
+# Radice del progetto (SigmaStudioAI o repo Gradus standalone)
 _ROOT = Path(__file__).resolve().parent.parent
 
 # Posizione gestita da Sigma: fuori dal pacchetto, cosi' i ~600 MB di pesi non

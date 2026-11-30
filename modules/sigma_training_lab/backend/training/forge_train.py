@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/forge_train.py — Pipeline di addestramento SLM da zero
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Il motore della schermata Forge: dal corpus grezzo al modello esportato.
 

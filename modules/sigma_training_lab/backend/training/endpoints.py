@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/endpoints.py — Pool di servitori Ollama
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Gestisce l'insieme di endpoint Ollama su cui Sigma distribuisce il lavoro.
 

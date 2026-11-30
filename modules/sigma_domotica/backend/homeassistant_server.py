@@ -2,7 +2,7 @@
 # core/mcp/homeassistant_server.py — Home Assistant MCP Server
 # Lights, switches, climate and sensors over the Home Assistant REST API
 # ==============================================================================
-"""Domotica for Sigma Studio agents, through Home Assistant.
+"""Domotica for SigmaStudioAI agents, through Home Assistant.
 
 Home Assistant is the right seam for this. It already speaks Zigbee, Z-Wave,
 Matter, Thread and Bluetooth LE, and it already solved pairing, reconnection and

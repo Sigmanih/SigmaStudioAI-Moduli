@@ -18,7 +18,7 @@ from core.logger import get_logger
 log = get_logger("creative_model_hub")
 
 TIMEOUT = 20
-UA = {"User-Agent": "SigmaStudio/8.0 (+model-hub)"}
+UA = {"User-Agent": "SigmaStudioAI/8.0 (+model-hub)"}
 
 # Estensioni che ha senso scaricare come pesi.
 WEIGHT_EXTS = (".safetensors", ".ckpt", ".pt", ".pth", ".bin", ".gguf", ".onnx")

@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/hardware.py — GPU Telemetry & Training Capability Report
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Hardware telemetry for the Training Lab.
 

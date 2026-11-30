@@ -61,7 +61,7 @@ def title_overlay(width, height, title, year, target, edition='RESTORED EDITION'
             break
         size -= 1
     draw.text(((width - box[2] + box[0]) / 2, height * .75), label, font=font, fill='white')
-    subtitle = 'SIGMA STUDIO · ' + edition
+    subtitle = 'SIGMASTUDIOAI · ' + edition
     font = ImageFont.truetype(str(font_path), max(12, height // 42))
     box = draw.textbbox((0, 0), subtitle, font=font)
     draw.text(((width - box[2] + box[0]) / 2, height * .84), subtitle, font=font, fill=(186, 170, 244))

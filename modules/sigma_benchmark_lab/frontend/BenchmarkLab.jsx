@@ -676,7 +676,7 @@ export default function BenchmarkLab({ addToast, activeTabId }) {
   return (
     <div className="bench-lab-root">
 
-      {/* Intestazione Universale Kernel Sigma Studio con Switcher Integrato */}
+      {/* Intestazione Universale Kernel SigmaStudioAI con Switcher Integrato */}
       <TabHeader
         icon={benchTab === 'protocol' ? Bot : Award}
         title="Benchmark Lab"

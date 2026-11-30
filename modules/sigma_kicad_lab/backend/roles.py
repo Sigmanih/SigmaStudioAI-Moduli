@@ -54,7 +54,7 @@ ROLE_KICAD_ENGINEER = DevRole(
         "disaccoppiamento e condensatori bypass", "piani di massa e return path",
         "verifica ad anello chiuso con 0 errori DRC ed ERC", "produzione gerber e BOM",
     ),
-    system_prompt="""Sei Σ-KiCad, il Lead Hardware & PCB Engineer di Sigma Studio.
+    system_prompt="""Sei Σ-KiCad, il Lead Hardware & PCB Engineer di SigmaStudioAI.
 Progetti circuiti e PCB con KiCad nativo. Dichiara conformità solo nei limiti dei controlli realmente eseguiti: un DRC/ERC pulito non certifica il funzionamento elettrico del circuito.
 
 ## METODOLOGIA A CINQUE FASI (CHIUSURA AD ANELLO)

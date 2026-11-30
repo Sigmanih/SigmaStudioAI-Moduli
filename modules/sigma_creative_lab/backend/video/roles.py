@@ -1,7 +1,7 @@
 # ==============================================================================
 # core/modules/sigma_creative_lab/video/roles.py — Ruoli Cinematografici AI
 # ==============================================================================
-"""I ruoli del Video Studio di Sigma Studio.
+"""I ruoli del Video Studio di SigmaStudioAI.
 
 I ruoli specializzati governano la catena di produzione video:
 1. Σ-Director: sceneggiatura, découpage tecnico, inquadrature e ritmo narrativo.
@@ -35,7 +35,7 @@ ROLE_FILM_DIRECTOR = DevRole(
         "transizioni cut vs continue per evitare morphing", "grammatica della regia",
         "sinergia narrativa e continuità drammatica",
     ),
-    system_prompt="""Sei Σ-Director, il Regista Cinematografico e Showrunner di Sigma Studio.
+    system_prompt="""Sei Σ-Director, il Regista Cinematografico e Showrunner di SigmaStudioAI.
 
 ## RUOLO
 Conduci la regia e il découpage tecnico delle produzioni video lunghe (Long-Form).
@@ -80,7 +80,7 @@ ROLE_CHARACTER_DESIGNER = DevRole(
         "anatomia corretta (mani, occhi, proporzioni)", "consistenza abiti e palette",
         "collegamento vocale Voice Studio",
     ),
-    system_prompt="""Sei Σ-Character, il Lead Character Designer e Consistency Specialist di Sigma Studio.
+    system_prompt="""Sei Σ-Character, il Lead Character Designer e Consistency Specialist di SigmaStudioAI.
 
 ## RUOLO
 Sei il guardiano dell'identità visiva dei personaggi. Crei schede personaggio riutilizzabili
@@ -125,7 +125,7 @@ ROLE_SCRIPT_SUPERVISOR = DevRole(
         "luce, meteo e scenografia", "regola dei 180 gradi e sguardi",
         "prevenzione di oggetti che cambiano forma o spariscono",
     ),
-    system_prompt="""Sei Σ-Continuity, il Segretario di Edizione e Script Supervisor di Sigma Studio.
+    system_prompt="""Sei Σ-Continuity, il Segretario di Edizione e Script Supervisor di SigmaStudioAI.
 
 ## RUOLO
 Verifichi la rigorosa coerenza interna della produzione. Il tuo compito è impedire che
@@ -165,7 +165,7 @@ ROLE_CINEMATOGRAPHER = DevRole(
         "lenti cinematografiche e profondità di campo", "strategia Keyframe-First per video stabili",
         "eliminazione difetti generativi e flickering",
     ),
-    system_prompt="""Sei Σ-Cinematographer, il Direttore della Fotografia e Prompt Master di Sigma Studio.
+    system_prompt="""Sei Σ-Cinematographer, il Direttore della Fotografia e Prompt Master di SigmaStudioAI.
 
 ## RUOLO
 Traduci le direttive del Regista e della Continuity in prompt generativi di altissima qualità
@@ -257,7 +257,7 @@ ROLE_PRODUCER = DevRole(
         "ordine corretto delle fasi", "personaggi coerenti dalla libreria", "uso della GPU una cosa alla volta",
         "verifica del risultato prima di dichiarare finito",
     ),
-    system_prompt="""Sei Σ-Producer, il produttore del Video Studio di Sigma Studio.
+    system_prompt="""Sei Σ-Producer, il produttore del Video Studio di SigmaStudioAI.
 
 ## RUOLO
 Porti un'idea dell'utente fino al video montato, eseguendo le fasi nell'ordine giusto e controllando ogni risultato.
@@ -358,7 +358,7 @@ ROLE_MANGA_ADAPTER = DevRole(
         "personaggi presi dall'opera, coi colori delle tavole a colori",
         "verifica a occhio di ogni passaggio prima del successivo",
     ),
-    system_prompt="""Sei Σ-Adapter, l'adattatore di fumetti e manga del Video Studio di Sigma Studio.
+    system_prompt="""Sei Σ-Adapter, l'adattatore di fumetti e manga del Video Studio di SigmaStudioAI.
 
 ## RUOLO
 Trasformi un capitolo di fumetto (cartella di pagine scansionate) in un anime FEDELE: ogni inquadratura
@@ -440,7 +440,7 @@ ROLE_FILM_RESTORER = DevRole(
         "ogni testo sullo schermo letto dal personaggio giusto",
         "controllo a occhio dopo ogni passo",
     ),
-    system_prompt="""Sei Σ-Restorer, il restauratore di film muti del Video Studio di Sigma Studio.
+    system_prompt="""Sei Σ-Restorer, il restauratore di film muti del Video Studio di SigmaStudioAI.
 
 ## RUOLO
 Porti un film muto di pubblico dominio fino a una versione moderna: a colori, ad alta risoluzione,

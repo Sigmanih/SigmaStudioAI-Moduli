@@ -140,7 +140,7 @@ def handle_video_restart(self):
     """POST /api/creative/video/restart — chiude i servizi video; ripartono alla prossima richiesta.
 
     Serve quando un'istanza resta bloccata o tiene memoria dopo un errore: prima
-    l'unico rimedio era riavviare tutto Sigma Studio.
+    l'unico rimedio era riavviare tutto SigmaStudioAI.
     """
     from core.modules.sigma_creative_lab.backends.comfy_launcher import BASE_PORT, instances
     from core.modules.sigma_creative_lab.video import clip_judge

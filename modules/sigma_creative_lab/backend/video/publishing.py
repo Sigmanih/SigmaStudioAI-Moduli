@@ -76,11 +76,11 @@ def english_metadata(facts, info, cards):
     resolution = f"{video['height']}p"
     extended = ' with Narration and New Score' if facts.get('make_music') else ' with Narration'
     suffix = next((s for s in (f' – Restored in Color & {resolution} | AI Remaster{extended}',
-                    f' – Restored in Color & {resolution} | AI Remaster', f' | {resolution} · Sigma Studio', '')
+                    f' – Restored in Color & {resolution} | AI Remaster', f' | {resolution} · SigmaStudioAI', '')
                    if len(prefix + s) <= 100), '')
     # Si abbrevia solo l'etichetta editoriale, mai il titolo originale.
     title = prefix + suffix
-    lines = [f'{prefix}, restored by Sigma Studio.', '', 'What we did:',
+    lines = [f'{prefix}, restored by SigmaStudioAI.', '', 'What we did:',
              '• AI-assisted film cleanup, stabilization and restoration',
              '• Consistent color processing, preserving protected original-color scenes',
              f'• Restored master at {resolution}',
@@ -96,7 +96,7 @@ def english_metadata(facts, info, cards):
     points = chapters(cards, float(info['format']['duration']), float(facts.get('intro_duration') or 0))
     if points:
         lines += ['', 'Chapters', *[f'{_clock(t)} {label}' for t, label in points]]
-    lines += ['', '#SigmaStudio #Restored #AIRestoration' + (' #Documentary' if facts.get('content_type') == 'documentary' else ' #SilentFilm')]
+    lines += ['', '#SigmaStudioAI #Restored #AIRestoration' + (' #Documentary' if facts.get('content_type') == 'documentary' else ' #SilentFilm')]
     return _validate_localization({'title': title, 'description': '\n'.join(lines)})
 
 
@@ -136,7 +136,7 @@ def localizations(base, languages, ask_text, cache_path, progress, check_cancell
                 error = ''
                 for _ in range(3):
                     answer = ask_text('Translate this YouTube title and description into ' + LANG_NAMES[language] + '. '
-                        'Preserve facts, proper names, resolution, every chapter timestamp and the Sigma Studio brand. '
+                        'Preserve facts, proper names, resolution, every chapter timestamp and the SigmaStudioAI brand. '
                         'Do not add dates, cast, sources, public-domain claims or other facts. '
                         'Title at most 100 characters; description at most 5000 UTF-8 bytes. '
                         'Return only a JSON object with title and description. ' + error + '\n' + json.dumps(base, ensure_ascii=False), 3000)
@@ -243,7 +243,7 @@ def create_package(video, directory, facts, cards, ask_text, progress=lambda mes
     package = {'standard': STANDARD, 'video': relative_video, 'default_language': default,
                'default_audio_language': default, 'localizations': locs, 'captions': captions,
                'audio_tracks': dubs, 'text_files': text_files, 'thumbnail': thumbnail.name,
-               'tags': [str(facts['title'])[:50], 'Sigma Studio', 'AI restoration', 'restored',
+               'tags': [str(facts['title'])[:50], 'SigmaStudioAI', 'AI restoration', 'restored',
                         'documentary' if facts.get('content_type') == 'documentary' else 'silent film'],
                'category_id': '1', 'privacy': 'private', 'made_for_kids': bool(facts.get('made_for_kids', False)),
                'contains_synthetic_media': True,

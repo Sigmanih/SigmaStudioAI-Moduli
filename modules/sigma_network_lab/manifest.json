@@ -11,7 +11,7 @@
   "sidebarCategory": "Infrastruttura & Sistema",
   "description": "Console di ricerca web live, HTTP API request builder (stile Postman), diagnostica DNS, Ping e Network MCP Server per agenti AI.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_network_lab",
   "tags": [

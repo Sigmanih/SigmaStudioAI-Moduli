@@ -16,7 +16,7 @@ class MemoryMCPServer(BaseMCPServer):
         super().__init__(
             name="Memory MCP",
             version="1.0.0",
-            description="Vector DB, RAG context broker, and episodic memory persistence for Sigma Studio"
+            description="Vector DB, RAG context broker, and episodic memory persistence for SigmaStudioAI"
         )
         self._init_tools()
         self._init_resources()
@@ -57,7 +57,7 @@ class MemoryMCPServer(BaseMCPServer):
 
         self.register_tool(
             name="search_knowledge_graph",
-            description="Query the conceptual graph and topics network of Sigma Studio.",
+            description="Query the conceptual graph and topics network of SigmaStudioAI.",
             input_schema={
                 "type": "object",
                 "properties": {
@@ -126,7 +126,7 @@ class MemoryMCPServer(BaseMCPServer):
         self.register_resource(
             uri="memory://knowledge/graph",
             name="Sigma Topics Knowledge Graph",
-            description="Structure of topics, modules, and sub-topics in Sigma Studio",
+            description="Structure of topics, modules, and sub-topics in SigmaStudioAI",
             mime_type="application/json",
             handler=self._read_knowledge_graph
         )

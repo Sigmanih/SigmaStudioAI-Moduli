@@ -1,4 +1,4 @@
-"""Download dei modelli dentro Sigma Studio.
+"""Download dei modelli dentro SigmaStudioAI.
 
 Sigma sa già *quali* modelli servono (model_registry) e *cosa manca* su questa
 macchina (discovery ComfyUI). Questo modulo chiude il cerchio: scarica i pesi
@@ -25,7 +25,7 @@ from core.logger import get_logger
 log = get_logger("creative_downloader")
 
 CHUNK = 1024 * 512
-USER_AGENT = "SigmaStudio/8.0 (+model-downloader)"
+USER_AGENT = "SigmaStudioAI/8.0 (+model-downloader)"
 
 
 # ---------------------------------------------------------------------------

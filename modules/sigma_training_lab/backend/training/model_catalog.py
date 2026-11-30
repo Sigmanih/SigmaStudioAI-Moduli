@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/model_catalog.py — i modelli tra cui scegliere
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Catalogo unificato dei modelli su cui il ciclo automatico può lavorare.
 
@@ -403,7 +403,7 @@ def search_hf_models(query: str, limit: int = 25) -> dict:
             "config": "true",
         })
         req = Request(f"{HF_MODELS_API}?{params}",
-                      headers={"User-Agent": "SigmaStudio/7.0"})
+                      headers={"User-Agent": "SigmaStudioAI/7.0"})
         with _urlopen()(req, timeout=12) as resp:
             raw = json.loads(resp.read().decode("utf-8"))
     except URLError as e:
@@ -544,7 +544,7 @@ def _has_gguf(repo_id: str) -> bool:
     """Un repo con GGUF si porta in casa senza convertire niente."""
     try:
         req = Request(f"{HF_MODELS_API}/{repo_id}",
-                      headers={"User-Agent": "SigmaStudio/7.0"})
+                      headers={"User-Agent": "SigmaStudioAI/7.0"})
         with _urlopen()(req, timeout=12) as resp:
             data = json.loads(resp.read().decode("utf-8"))
     except Exception:
@@ -630,7 +630,7 @@ def _repo_files(repo_id: str) -> tuple:
     """
     try:
         req = Request(f"{HF_MODELS_API}/{repo_id}",
-                      headers={"User-Agent": "SigmaStudio/7.0"})
+                      headers={"User-Agent": "SigmaStudioAI/7.0"})
         with _urlopen()(req, timeout=12) as resp:
             data = json.loads(resp.read().decode("utf-8"))
     except Exception:

@@ -11,7 +11,7 @@
   "sidebarCategory": "Comunicazione & Social",
   "description": "Client webmail integrato con lettura inbox, visualizzatore email HTML, compositore con supporto bozze agenti AI, configurazione sicura SMTP/IMAP ed Email MCP Server.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_email_client",
   "tags": [

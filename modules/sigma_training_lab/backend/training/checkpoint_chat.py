@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/checkpoint_chat.py — Chat di prova sui checkpoint in corso
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Interroga l'ultimo checkpoint mentre il training prosegue.
 

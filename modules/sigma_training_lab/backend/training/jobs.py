@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/jobs.py — Training Jobs Execution (CUDA-optimised) & Export
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Lifecycle of the training jobs launched from the Training Lab.
 
@@ -233,7 +233,7 @@ def resolve_dataset(dataset_id: str) -> dict:
 # Shared header: sets the allocator/visibility *before* torch is imported, then
 # turns on the CUDA fast paths and prints the hardware the job actually got.
 _PREAMBLE = '''# ==============================================================
-# {method_label} — generato da Sigma Studio Training Lab
+# {method_label} — generato da SigmaStudioAI Training Lab
 # Job {job_id} | modello {base_model} | dataset {dataset_name}
 # ==============================================================
 import json, os, sys, time
@@ -1756,7 +1756,7 @@ sigma("FATTO")
 # Gradus Functional Weight Engine: i pesi del modello target non vengono
 # memorizzati ma GENERATI da un decoder AILO congelato guidato da un codebook VQ.
 # Il motore ha forward e backward scritti a mano (nessun autograd), con i percorsi
-# CUDA ottimizzati da Sigma Studio. Vedi gradus/NOTICE.md.
+# CUDA ottimizzati da SigmaStudioAI. Vedi gradus/NOTICE.md.
 sys.path.insert(0, r"{base_dir}")
 
 try:
@@ -1764,7 +1764,7 @@ try:
     from gradus.logging_utils import get_logger
 except ImportError as e:
     sigma("ERRORE: motore Gradus non disponibile: %s" % e)
-    sigma("Il pacchetto 'gradus' deve trovarsi nella root di Sigma Studio")
+    sigma("Il pacchetto 'gradus' deve trovarsi nella root di SigmaStudioAI")
     sys.exit(1)
 
 RUN_DIR = r"{output_dir}" + "/fwe_run"
@@ -2759,7 +2759,7 @@ def _sync_script_template(job: dict) -> bool:
 
     Gli script sono file congelati su disco al momento della creazione: un job
     creato prima di una correzione al template la riavvia identica, e l'utente
-    rivede lo stesso errore anche dopo aver aggiornato Sigma Studio. Il tag
+    rivede lo stesso errore anche dopo aver aggiornato SigmaStudioAI. Il tag
     SIGMA_TEMPLATE in testa allo script dice da quale versione del template
     nasce; se non combacia con quella attuale lo script viene rigenerato dalla
     richiesta salvata. La cartella del run — e con essa i checkpoint — non viene
@@ -2869,7 +2869,7 @@ def start_training_job(job_id: str, total_steps: int | None = None) -> dict:
     if total_steps:
         env["GRADUS_STEPS"] = str(int(total_steps))
 
-    header = (f"===== Sigma Studio Training Lab =====\n"
+    header = (f"===== SigmaStudioAI Training Lab =====\n"
               f"Job {job_id} | {job.get('method_label', job['method'])}\n"
               f"Modello: {job['base_model']} | Dataset: {job.get('dataset_name')}\n"
               f"GPU: {', '.join(job.get('gpu_plan', {}).get('devices', [])) or 'CPU'}"
@@ -3123,7 +3123,7 @@ def gpu_process_inventory() -> dict:
     risolve:
 
       training — appartiene a un job di Sigma: e' cio' che si vuole poter chiudere
-      sigma    — Sigma Studio stesso: mai chiudibile da qui
+      sigma    — SigmaStudioAI stesso: mai chiudibile da qui
       sistema  — processi di Windows senza cui la sessione non sta in piedi
       esterno  — tutto il resto: mostrato perche' occupa la scheda, ma non e'
                  roba nostra e va trattato come tale
@@ -3194,7 +3194,7 @@ def terminate_gpu_process(pid: int | str) -> dict:
 
     if pid in set(_catena_di_processi(os.getpid())):
         return {"success": False,
-                "error": (f"Il processo {pid} è Sigma Studio stesso (o il suo "
+                "error": (f"Il processo {pid} è SigmaStudioAI stesso (o il suo "
                           "lanciatore): chiuderlo da qui spegnerebbe anche "
                           "l'interfaccia che te lo sta chiedendo.")}
 

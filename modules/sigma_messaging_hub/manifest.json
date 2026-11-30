@@ -11,7 +11,7 @@
   "sidebarCategory": "Comunicazione & Social",
   "description": "Centro di controllo per canali Telegram, Slack e Discord Webhook, dispatcher notifiche broadcast e Messaging MCP Server.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_messaging_hub",
   "tags": [

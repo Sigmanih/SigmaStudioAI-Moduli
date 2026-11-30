@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/audit.py — Verifica che i verdetti siano dati per il motivo giusto
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Un benchmark si fida di due cose: che il modello risponda, e che noi
 capiamo la sua risposta. La seconda e' codice nostro, quindi va verificata.

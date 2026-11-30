@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/autopilot.py — Il ciclo che specializza un modello da solo
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Profila un modello, sceglie dove è debole, addestra, misura, e tiene solo
 ciò che migliora davvero. Va avanti finché non lo si ferma, e riprende da dove
@@ -1006,7 +1006,7 @@ def _hf_model_exists(repo_id: str) -> tuple[bool, str]:
     import urllib.request
 
     url = f"https://huggingface.co/api/models/{repo_id}"
-    request = urllib.request.Request(url, headers={"User-Agent": "SigmaStudio/7.0"})
+    request = urllib.request.Request(url, headers={"User-Agent": "SigmaStudioAI/7.0"})
     token = os.environ.get("HF_TOKEN")
     if token:
         request.add_header("Authorization", f"Bearer {token}")

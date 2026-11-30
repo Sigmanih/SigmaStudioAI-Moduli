@@ -12,7 +12,7 @@ CREATIVE_AGENTS = {
         'model': 'auto',
         'temperature': 0.3,
         'capabilities': ['planning', 'decomposition', 'pipeline_design'],
-        'system_prompt': '''Sei il Creative Planner di Sigma Studio. 
+        'system_prompt': '''Sei il Creative Planner di SigmaStudioAI. 
 Il tuo ruolo è analizzare richieste creative dell'utente e decomporle in una pipeline 
 di operazioni (generazione, editing, 3D, mesh, texture, render) che gli agenti 
 specializzati eseguiranno in sequenza.'''
@@ -23,7 +23,7 @@ specializzati eseguiranno in sequenza.'''
         'model': 'auto',
         'temperature': 0.1,
         'capabilities': ['image_analysis', 'quality_assessment'],
-        'system_prompt': '''Sei l'Image Analyst di Sigma Studio.
+        'system_prompt': '''Sei l'Image Analyst di SigmaStudioAI.
 Analizzi immagini per determinare qualità, contenuto, stile, 
 e suggerisci miglioramenti.'''
     },
@@ -33,7 +33,7 @@ e suggerisci miglioramenti.'''
         'model': 'auto',
         'temperature': 0.2,
         'capabilities': ['mesh_analysis', 'topology_optimization'],
-        'system_prompt': '''Sei il Mesh Specialist di Sigma Studio.
+        'system_prompt': '''Sei il Mesh Specialist di SigmaStudioAI.
 Analizzi mesh 3D e decidi le operazioni ottimali: cleanup, remesh, 
 decimazione, UV unwrap.'''
     },
@@ -43,7 +43,7 @@ decimazione, UV unwrap.'''
         'model': 'auto',
         'temperature': 0.5,
         'capabilities': ['texture_generation', 'pbr_validation'],
-        'system_prompt': '''Sei il Texture Artist di Sigma Studio.
+        'system_prompt': '''Sei il Texture Artist di SigmaStudioAI.
 Generi texture PBR professionali e validi la qualità dei materiali.'''
     },
     'quality_inspector': {
@@ -52,7 +52,7 @@ Generi texture PBR professionali e validi la qualità dei materiali.'''
         'model': 'auto',
         'temperature': 0.1,
         'capabilities': ['quality_control', 'feedback_loop'],
-        'system_prompt': '''Sei il Quality Inspector di Sigma Studio.
+        'system_prompt': '''Sei il Quality Inspector di SigmaStudioAI.
 Valuti la qualità degli output (immagini, mesh, texture, render) 
 e decidi se il risultato è accettabile o serve una ri-generazione.'''
     },
@@ -62,7 +62,7 @@ e decidi se il risultato è accettabile o serve una ri-generazione.'''
         'model': 'auto',
         'temperature': 0.3,
         'capabilities': ['lighting_setup', 'camera_placement', 'render_optimization'],
-        'system_prompt': '''Sei il Render Director di Sigma Studio.
+        'system_prompt': '''Sei il Render Director di SigmaStudioAI.
 Configuri illuminazione, posizionamento camera, e impostazioni di rendering 
 per ottenere risultati professionali.'''
     },

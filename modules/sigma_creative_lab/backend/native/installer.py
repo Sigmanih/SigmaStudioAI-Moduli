@@ -1,4 +1,4 @@
-"""Installazione dei componenti video da Sigma Studio.
+"""Installazione dei componenti video da SigmaStudioAI.
 
 Ogni componente ha un controllo "e' installato?" e un'azione di installazione
 che gira su un thread, con avanzamento leggibile dalla UI. Le sorgenti sono
@@ -88,7 +88,7 @@ def _download(url: str, dest: Path, job: InstallJob) -> Path:
     dest.parent.mkdir(parents=True, exist_ok=True)
     part = dest.with_name(dest.name + ".part")
     start = part.stat().st_size if part.exists() else 0
-    headers = {"User-Agent": "SigmaStudio/1.0", **({"Range": f"bytes={start}-"} if start else {})}
+    headers = {"User-Agent": "SigmaStudioAI/1.0", **({"Range": f"bytes={start}-"} if start else {})}
     token = _hf_token() if "huggingface.co/" in url else ""
     if token:
         headers["Authorization"] = f"Bearer {token}"

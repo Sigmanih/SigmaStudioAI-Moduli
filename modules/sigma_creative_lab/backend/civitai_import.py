@@ -69,7 +69,7 @@ def family_of(base_model: str) -> str:
 
 
 def _headers(token: str) -> dict:
-    h = {"User-Agent": "SigmaStudio/1.0"}
+    h = {"User-Agent": "SigmaStudioAI/1.0"}
     if token:
         h["Authorization"] = f"Bearer {token}"
     return h

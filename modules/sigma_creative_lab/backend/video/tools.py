@@ -1903,7 +1903,7 @@ def esegui(nome: str, argomenti: Optional[Dict[str, Any]] = None) -> Dict[str, A
 # ---------------------------------------------------------------------------
 
 def provider():
-    """Confeziona il ToolProvider per l'harness di Sigma Studio."""
+    """Confeziona il ToolProvider per l'harness di SigmaStudioAI."""
     from core.harness.tool_providers import ToolProvider
 
     nomi_dichiarati = {

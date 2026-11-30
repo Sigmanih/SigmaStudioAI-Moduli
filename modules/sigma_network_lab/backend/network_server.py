@@ -166,8 +166,8 @@ class NetworkMCPServer(BaseMCPServer):
         ip = node_ip or kwargs.get("query") or "127.0.0.1"
         return {"success": True, "node_ip": ip, "status": "online", "latency_ms": 2}
 
-    def _handle_search_web(self, query: str = "Sigma Studio", max_results: int = 5, **kwargs):
-        target_query = query or kwargs.get("query") or "Sigma Studio"
+    def _handle_search_web(self, query: str = "SigmaStudioAI", max_results: int = 5, **kwargs):
+        target_query = query or kwargs.get("query") or "SigmaStudioAI"
         try:
             import urllib.request
             import urllib.parse
@@ -229,7 +229,7 @@ class NetworkMCPServer(BaseMCPServer):
             import ssl
             req_headers = headers or {}
             if "User-Agent" not in req_headers:
-                req_headers["User-Agent"] = "SigmaStudio-MCP/1.0"
+                req_headers["User-Agent"] = "SigmaStudioAI-MCP/1.0"
 
             data_bytes = body.encode("utf-8") if body else None
             req = urllib.request.Request(target_url, data=data_bytes, headers=req_headers, method=method.upper())

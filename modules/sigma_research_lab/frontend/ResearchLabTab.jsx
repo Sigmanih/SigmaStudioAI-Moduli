@@ -47,7 +47,7 @@ export default function ResearchLabTab({ onTasksUpdated, addToast }) {
       {/* Animated Translucent Cyber Space Background Canvas */}
       <TechSpaceCanvas isLight={theme === 'light'} />
 
-      {/* Intestazione Universale Kernel Sigma Studio */}
+      {/* Intestazione Universale Kernel SigmaStudioAI */}
       <TabHeader
         icon={FlaskConical}
         title="Pipelines Lab"

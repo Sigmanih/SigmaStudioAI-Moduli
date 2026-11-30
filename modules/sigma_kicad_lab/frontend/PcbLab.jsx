@@ -9,7 +9,7 @@ import { useApp } from '../../contexts/AppContext';
 import PcbEditor from './components/PcbEditor';
 
 // ==============================================================================
-// PcbLab — Sigma Studio Native KiCad PCB Design & Agent Team Studio
+// PcbLab — SigmaStudioAI Native KiCad PCB Design & Agent Team Studio
 // ==============================================================================
 
 //: L'agente che lavora sulla scheda: uno solo, quello vero. Il nome sta qui

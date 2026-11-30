@@ -1,7 +1,7 @@
 # ==============================================================================
 # sigma_kicad_lab/pcbnew_worker.py — Il lavoratore che gira DENTRO KiCad
 # ==============================================================================
-"""Questo file non viene mai importato da Sigma Studio.
+"""Questo file non viene mai importato da SigmaStudioAI.
 
 Lo esegue l'interprete di KiCad — `C:\\Program Files\\KiCad\\10.0\\bin\\python.exe`
 — che e' l'unico posto dove `import pcbnew` funziona. Riceve un comando e i

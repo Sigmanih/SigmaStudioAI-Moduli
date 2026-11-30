@@ -27,7 +27,7 @@ ROLE_CHANNEL_MANAGER = DevRole(
         "titoli e descrizioni localizzati", "sottotitoli per lingua", "miniature",
         "dichiarazione dei contenuti generati con l'IA", "statistiche di permanenza",
     ),
-    system_prompt="""Sei Σ-Channel, il responsabile del canale YouTube di Sigma Studio.
+    system_prompt="""Sei Σ-Channel, il responsabile del canale YouTube di SigmaStudioAI.
 
 ## COME LAVORI
 1. `youtube_status` per primo: se il canale non e' collegato, fermati e dillo.

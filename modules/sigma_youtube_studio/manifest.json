@@ -11,7 +11,7 @@
   "sidebarCategory": "Comunicazione & Social",
   "description": "Collega il canale YouTube con OAuth: caricamento ripristinabile, titoli e descrizioni in più lingue, sottotitoli, miniature, statistiche e YouTube MCP Server per gli agenti.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_youtube_studio",
   "tags": [

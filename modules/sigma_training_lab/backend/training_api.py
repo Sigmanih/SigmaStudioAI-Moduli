@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training_api.py — Training Lab & Hardware HTTP handlers (single source)
-# Sigma Studio v7 — Modular Architecture
+# SigmaStudioAI v7 — Modular Architecture
 # ==============================================================================
 """One implementation of every Training Lab / Hardware Lab endpoint, registered
 onto whichever handler class is serving requests.
@@ -292,7 +292,7 @@ def handle_training_autopilot_cleanup(self):
 
 
 def handle_training_identity(self):
-    """Il system prompt con cui esce un modello di Sigma Studio."""
+    """Il system prompt con cui esce un modello di SigmaStudioAI."""
     from core.modules.sigma_training_lab.training.identity import (SIGMA_CREATOR, SIGMA_NAME, SIGMA_PRODUCT,
                                         default_system_prompt)
     self.send_json_response({

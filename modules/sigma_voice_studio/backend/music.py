@@ -241,7 +241,7 @@ class MusicService:
             from core.modules.sigma_creative_lab.backends.resources import accelerator_busy
         except ImportError:
             return 'Installa Creative Lab per riprendere la composizione'
-        return 'In attesa: la GPU sta eseguendo un altro lavoro di Sigma Studio' if accelerator_busy() else ''
+        return 'In attesa: la GPU sta eseguendo un altro lavoro di SigmaStudioAI' if accelerator_busy() else ''
 
     @staticmethod
     def reserve(job):

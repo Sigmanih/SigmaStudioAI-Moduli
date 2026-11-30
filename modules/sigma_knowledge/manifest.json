@@ -11,7 +11,7 @@
   "sidebarCategory": "Conoscenza & Calcolo",
   "description": "Modulo completo per la gestione degli Argomenti e Knowledge Base: grafo relazionale interattivo D3.js, Universal Knowledge Nodes explorer, server MCP per creazione/modifica/estrazione file con validazione sintattica AST Python e backup automatico.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_knowledge",
   "tags": [

@@ -9,7 +9,7 @@ const MIN_HEIGHT = 400;
 
 // ==============================================================================
 // TaskFloatingPanel — Draggable & resizable floating task board
-// Inspired by ChatFloatingPanel with glassmorphism Sigma Studio style
+// Inspired by ChatFloatingPanel with glassmorphism SigmaStudioAI style
 // ==============================================================================
 
 export default function TaskFloatingPanel({ tasks, onAdd, onEdit, onDelete, onToggleStatus, onOpenFile, onClearAll, onClose }) {

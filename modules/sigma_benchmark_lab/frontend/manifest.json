@@ -11,7 +11,7 @@
   "sidebarCategory": "Studio, Ricerca & AI",
   "description": "Suite di 11 benchmark ufficiali (MMLU, GSM8K, HumanEval, ARC, MATH, MMLU-Pro, TruthfulQA, BBH, GPQA, MBPP), inferenza oggettiva locale multi-scheda e audit riproducibile.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_benchmark_lab",
   "tags": ["Benchmark", "MMLU", "GSM8K", "HumanEval", "ARC", "MATH", "MMLU-Pro", "Evaluation"],

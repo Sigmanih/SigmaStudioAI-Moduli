@@ -1,7 +1,7 @@
 # ==============================================================================
 # sigma_youtube_studio/youtube_api.py — YouTube Data API v3 e Analytics, via REST
 # ==============================================================================
-"""Il canale YouTube dell'operatore visto da Sigma Studio.
+"""Il canale YouTube dell'operatore visto da SigmaStudioAI.
 
 Chiamate REST dirette con `requests` invece del client Google ufficiale: le
 operazioni che servono sono una decina, e `google-api-python-client` porterebbe

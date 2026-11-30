@@ -16,7 +16,7 @@ import SlmForge from './SlmForge';
 import './styles/training-lab.css';
 
 // ==============================================================================
-// TRAINING LAB — Sigma Studio v7.0
+// TRAINING LAB — SigmaStudioAI v7.0
 // Main modes: Documentazione (1st) | Autopilota (2nd) | Semi-assistito (3rd) | Manuale (4th)
 // Inside Manuale: Dataset | Training | Forgia SLM | Monitor
 // ==============================================================================
@@ -229,7 +229,7 @@ export default function TrainingLab({ addToast: _addToast, onTasksUpdated, openT
 
       <Toast toast={toast} onClose={() => setToast(null)} />
 
-      {/* Intestazione Universale Kernel Sigma Studio */}
+      {/* Intestazione Universale Kernel SigmaStudioAI */}
       <TabHeader
         icon={Brain}
         title="Training Lab"

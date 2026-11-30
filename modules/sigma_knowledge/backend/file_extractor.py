@@ -1,6 +1,6 @@
 # ==============================================================================
 # sigma_knowledge/backend/file_extractor.py — Extraction, Validation & Auto-saving of Files
-# Sigma Studio — Modulo Argomenti & Knowledge
+# SigmaStudioAI — Modulo Argomenti & Knowledge
 # ==============================================================================
 """Extracts code blocks, markdown documents, and scripts from LLM responses,
 performs AST syntax validation on Python files, creates automatic backups,

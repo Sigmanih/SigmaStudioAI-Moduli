@@ -1,6 +1,6 @@
-# Creative Lab 3D/2D — Sigma Studio Module
+# Creative Lab 3D/2D — SigmaStudioAI Module
 
-Modulo open-source per la generazione e manipolazione multimodale in **Sigma Studio**.
+Modulo open-source per la generazione e manipolazione multimodale in **SigmaStudioAI**.
 
 ## Funzionalità
 - 🎨 Text-to-Image (FLUX.1, SDXL, SD 1.5) via ComfyUI o API cloud
@@ -14,7 +14,7 @@ Modulo open-source per la generazione e manipolazione multimodale in **Sigma Stu
 - 🤖 11 tool MCP per agenti AI
 
 ## Installazione
-Dal **Hub Moduli & Estensioni** di Sigma Studio → Installa "Creative Lab 3D/2D"
+Dal **Hub Moduli & Estensioni** di SigmaStudioAI → Installa "Creative Lab 3D/2D"
 
 ## Struttura
 ```
@@ -26,4 +26,4 @@ sigma_creative_lab/
 ```
 
 ---
-Parte di [SigmaStudio-Moduli](https://github.com/Sigmanih/SigmaStudio-Moduli)
+Parte di [SigmaStudioAI-Moduli](https://github.com/Sigmanih/SigmaStudioAI-Moduli)

@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 
 // ==============================================================================
-// TrainingDocs — Redesign Smart & Moderno per Sigma Studio
+// TrainingDocs — Redesign Smart & Moderno per SigmaStudioAI
 // ==============================================================================
 
 const VRAM_RECOMMENDATIONS = {
@@ -540,7 +540,7 @@ export default function TrainingDocs() {
             }}>
               <div style={{ fontSize: '0.72rem', color: 'var(--text-dim)', lineHeight: 1.6, marginBottom: '12px' }}>
                 Una volta completato il training, il modello pacchettizzato viene registrato in <strong>Ollama</strong>.
-                Puoi testarlo direttamente dal terminale o selezionarlo dal menu a tendina della chat di Sigma Studio.
+                Puoi testarlo direttamente dal terminale o selezionarlo dal menu a tendina della chat di SigmaStudioAI.
               </div>
 
               <div style={{

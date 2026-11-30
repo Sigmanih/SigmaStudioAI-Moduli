@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/datasets.py — HuggingFace & Local Dataset Manager
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Dataset management for LLM training: featured datasets list, HuggingFace Hub
 search, local dataset import (JSONL, JSON, CSV, TXT), and dataset deletion.
@@ -63,7 +63,7 @@ def _get_urlopen():
 def search_hf_datasets(query: str, limit: int = 20) -> dict:
     try:
         params = urlencode({"search": query, "limit": min(limit, 50), "full": "true", "sort": "downloads", "direction": -1})
-        req = Request(f"{HF_API_BASE}?{params}", headers={"User-Agent": "SigmaStudio/7.0"})
+        req = Request(f"{HF_API_BASE}?{params}", headers={"User-Agent": "SigmaStudioAI/7.0"})
         fn_urlopen = _get_urlopen()
         with fn_urlopen(req, timeout=10) as resp:
             raw = json.loads(resp.read().decode("utf-8"))
@@ -88,7 +88,7 @@ def search_hf_datasets(query: str, limit: int = 20) -> dict:
 def get_hf_dataset_info(dataset_id: str) -> dict:
     try:
         url = f"{HF_API_BASE}/{quote(dataset_id, safe='/')}"
-        req = Request(url, headers={"User-Agent": "SigmaStudio/7.0"})
+        req = Request(url, headers={"User-Agent": "SigmaStudioAI/7.0"})
         fn_urlopen = _get_urlopen()
         with fn_urlopen(req, timeout=10) as resp:
             ds = json.loads(resp.read().decode("utf-8"))
@@ -105,7 +105,7 @@ def get_hf_dataset_info(dataset_id: str) -> dict:
                     f"?dataset={quote(dataset_id, safe='/')}"
                     f"&config={quote(structure['config'])}"
                     f"&split={quote(structure['splits'][0])}")
-                with fn_urlopen(Request(preview_url, headers={"User-Agent": "SigmaStudio/7.0"}),
+                with fn_urlopen(Request(preview_url, headers={"User-Agent": "SigmaStudioAI/7.0"}),
                                 timeout=8) as prev_resp:
                     rows = json.loads(prev_resp.read().decode("utf-8")).get("rows", [])[:3]
                     preview = [r.get("row", {}) for r in rows]
@@ -127,7 +127,7 @@ def _splits_for(dataset_id: str, config: str) -> list[str]:
     url = ("https://datasets-server.huggingface.co/splits"
            f"?dataset={quote(dataset_id, safe='/')}&config={quote(config)}")
     try:
-        req = Request(url, headers={"User-Agent": "SigmaStudio/7.0"})
+        req = Request(url, headers={"User-Agent": "SigmaStudioAI/7.0"})
         with _get_urlopen()(req, timeout=10) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
         return [e["split"] for e in payload.get("splits", []) if e.get("split")]
@@ -146,7 +146,7 @@ def describe_hf_structure(dataset_id: str) -> dict:
     url = ("https://datasets-server.huggingface.co/splits"
            f"?dataset={quote(dataset_id, safe='/')}")
     try:
-        req = Request(url, headers={"User-Agent": "SigmaStudio/7.0"})
+        req = Request(url, headers={"User-Agent": "SigmaStudioAI/7.0"})
         with _get_urlopen()(req, timeout=10) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
     except Exception as exc:

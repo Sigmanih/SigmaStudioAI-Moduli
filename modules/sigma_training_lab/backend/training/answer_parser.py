@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/answer_parser.py — Grading answer extraction for benchmarks
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Estrae la risposta finale del modello e la confronta con la verità di base.
 

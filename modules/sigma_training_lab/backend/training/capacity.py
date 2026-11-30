@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/capacity.py — Quante istanze parallele regge un modello
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Stima e misura quante richieste in parallelo un modello puo' davvero servire.
 

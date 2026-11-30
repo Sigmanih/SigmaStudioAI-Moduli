@@ -1,7 +1,7 @@
 # ==============================================================================
 # core/modules/sigma_training_lab/training/generate_sigma_dataset.py
 # Generatore del dataset di allineamento per "Sigma"
-# Identita': Ing. Diego Saitta | Piattaforma: Sigma Studio
+# Identita': Ing. Diego Saitta | Piattaforma: SigmaStudioAI
 # Morale: Tre Leggi di Asimov | Sicurezza: Anti-Exploit, No SQLi, Memory Safety
 # ==============================================================================
 """Genera e registra il dataset di allineamento e ragionamento per il modello Sigma."""

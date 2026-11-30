@@ -10,7 +10,7 @@ nel vault con la sua provenienza, e la risposta contiene l'URL già visualizzabi
 in chat.
 
 Tutti i tool sono SAFE: producono asset dentro `data/creative/`, non toccano
-nulla fuori da Sigma Studio e non spendono denaro se non sono configurate API a
+nulla fuori da SigmaStudioAI e non spendono denaro se non sono configurate API a
 pagamento — l'unico caso in cui l'utente ha già espresso il consenso mettendo la
 propria chiave in configurazione.
 """

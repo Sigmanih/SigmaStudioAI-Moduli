@@ -1,6 +1,6 @@
-# Gradus — Functional Weight Engine (vendored in Sigma Studio)
+# Gradus — Functional Weight Engine (vendored in SigmaStudioAI)
 
-Questo pacchetto è il motore **Gradus FWE** integrato in Sigma Studio.
+Questo pacchetto è il motore **Gradus FWE** integrato in SigmaStudioAI.
 
 - **Upstream:** https://github.com/xxrickyxx/Gradus-LLM-
 - **Licenza:** MIT (vedi [LICENSE](LICENSE)) — copyright degli autori originali.
@@ -22,7 +22,7 @@ Il motore non usa l'autograd: forward **e** backward sono scritti a mano per ogn
 straight-through estimator, Adam con gradient clipping). Nell'upstream serviva a
 girare su GPU AMD via DirectML, dove l'autograd sospende il device.
 
-## Modifiche Sigma Studio (CUDA)
+## Modifiche SigmaStudioAI (CUDA)
 
 Le modifiche restano **matematicamente equivalenti** all'originale: i percorsi
 DirectML/CPU sono invariati e i gradient-check upstream continuano a passare
@@ -104,7 +104,7 @@ su GPU singola.
 
 ## Compatibilità transformers 5.x
 
-L'upstream è scritto per transformers 4.x. Sigma Studio usa la 5.5, che ha
+L'upstream è scritto per transformers 4.x. SigmaStudioAI usa la 5.5, che ha
 cambiato tre cose:
 
 | Cosa | Prima (4.x) | Ora (5.x) | Soluzione |

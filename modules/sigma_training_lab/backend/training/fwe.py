@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/fwe.py — Gradus Functional Weight Engine integration
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Bridge between the Training Lab and the vendored Gradus FWE engine.
 

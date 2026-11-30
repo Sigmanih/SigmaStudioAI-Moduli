@@ -1,6 +1,6 @@
-# Pipelines Lab & Dynamic Swarm — Sigma Studio Module
+# Pipelines Lab & Dynamic Swarm — SigmaStudioAI Module
 
-Modulo di orchestrazione DAG e swarm multi-agente per **Sigma Studio**.
+Modulo di orchestrazione DAG e swarm multi-agente per **SigmaStudioAI**.
 
 ## Funzionalità
 - 🚀 Pipeline Predefinita con template pronti e memoria distribuita

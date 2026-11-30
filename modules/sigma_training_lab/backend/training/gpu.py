@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/gpu.py — Universal Accelerator Layer (CUDA-first, vendor agnostic)
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Single source of truth about the compute hardware available for training.
 

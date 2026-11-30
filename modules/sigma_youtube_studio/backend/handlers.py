@@ -87,7 +87,7 @@ def auth_start(request: Request):
         raise HTTPException(status_code=400, detail=str(exc))
 
 
-_PAGE = """<!doctype html><html lang="it"><head><meta charset="utf-8"><title>Sigma Studio · YouTube</title>
+_PAGE = """<!doctype html><html lang="it"><head><meta charset="utf-8"><title>SigmaStudioAI · YouTube</title>
 <style>body{{font-family:system-ui,sans-serif;background:#0d1117;color:#e6edf3;display:grid;place-items:center;
 height:100vh;margin:0}}div{{max-width:460px;text-align:center}}h1{{color:{color}}}</style></head>
 <body><div><h1>{title}</h1><p>{text}</p></div><script>setTimeout(()=>window.close(),{close})</script></body></html>"""
@@ -103,7 +103,7 @@ def oauth_callback(code: str = "", state: str = "", error: str = ""):
         out = yt.complete_authorization(code=code, state=state)
         name = (out.get("channel") or {}).get("title") or "il tuo canale"
         return HTMLResponse(_PAGE.format(color="#3fb950", title="Canale collegato",
-                                         text=f"Sigma Studio ora gestisce {name}. Questa finestra si chiude da sola.",
+                                         text=f"SigmaStudioAI ora gestisce {name}. Questa finestra si chiude da sola.",
                                          close=2500))
     except yt.YouTubeError as exc:
         return HTMLResponse(_PAGE.format(color="#f85149", title="Collegamento non riuscito", text=str(exc),

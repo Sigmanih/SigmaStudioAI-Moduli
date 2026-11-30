@@ -1004,7 +1004,7 @@ def _genera_sch_base(clean_name: str, extra_symbols: List[str] = None) -> str:
   (paper "A4")
   (title_block
     (title "{clean_name}")
-    (company "Sigma Studio Hardware")
+    (company "SigmaStudioAI Hardware")
   )
 {sym_block}
 )

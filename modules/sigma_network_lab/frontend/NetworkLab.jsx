@@ -1,5 +1,5 @@
 // ==============================================================================
-// NetworkLab.jsx — Sigma Studio Network Explorer & Web Research Console
+// NetworkLab.jsx — SigmaStudioAI Network Explorer & Web Research Console
 // ==============================================================================
 import React, { useState, useEffect } from 'react';
 import {
@@ -45,7 +45,7 @@ export default function NetworkLab() {
 
   // --- 5. MCP Tool Tester State ---
   const [mcpSelectedTool, setMcpSelectedTool] = useState('search_web');
-  const [mcpToolParam, setMcpToolParam] = useState('Sigma Studio AI');
+  const [mcpToolParam, setMcpToolParam] = useState('SigmaStudioAI AI');
   const [mcpResult, setMcpResult] = useState(null);
   const [mcpLoading, setMcpLoading] = useState(false);
 
@@ -214,7 +214,7 @@ export default function NetworkLab() {
 
   return (
     <div className="netlab-container">
-      {/* Intestazione Universale Kernel Sigma Studio con Sub-Tab Switcher */}
+      {/* Intestazione Universale Kernel SigmaStudioAI con Sub-Tab Switcher */}
       <TabHeader
         icon={Globe}
         title="AI Web Browser"
@@ -723,7 +723,7 @@ export default function NetworkLab() {
                 <Cpu size={15} color="#00f2fe" /> Network MCP Suite per Agenti AI
               </h3>
               <p style={{ fontSize: '0.72rem', color: '#8b949e', marginBottom: 14 }}>
-                Strumenti di rete disponibili per l'Admin Developer Agent e la Swarm P2P di Sigma Studio.
+                Strumenti di rete disponibili per l'Admin Developer Agent e la Swarm P2P di SigmaStudioAI.
               </p>
 
               <div className="netlab-input-group">

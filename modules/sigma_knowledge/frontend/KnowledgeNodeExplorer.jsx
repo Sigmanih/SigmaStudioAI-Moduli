@@ -134,7 +134,7 @@ export default function KnowledgeNodeExplorer() {
               🌐 Universal Knowledge Nodes & App Explorer
             </h1>
             <p style={{ margin: 0, fontSize: '0.78rem', color: '#ffffff', lineHeight: 1.4 }}>
-              Gestione nodi gerarchici universali, codice, documenti ed applicativi integrati in Sigma Studio.
+              Gestione nodi gerarchici universali, codice, documenti ed applicativi integrati in SigmaStudioAI.
             </p>
           </div>
 

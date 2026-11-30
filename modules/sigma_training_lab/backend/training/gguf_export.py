@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/gguf_export.py — Conversione HuggingFace -> GGUF (architettura Llama)
-# Sigma Studio v7 — Modular Training Sub-package
+# SigmaStudioAI v7 — Modular Training Sub-package
 # ==============================================================================
 """Esporta un modello Llama-like in GGUF senza dipendere da llama.cpp.
 

@@ -1,5 +1,5 @@
 # ==============================================================================
-# sigma_kicad_lab/pcbnew_bridge.py — L'API Python di KiCad, da Sigma Studio
+# sigma_kicad_lab/pcbnew_bridge.py — L'API Python di KiCad, da SigmaStudioAI
 # ==============================================================================
 """Creare schede e aggiungere componenti veri, usando KiCad invece di imitarlo.
 
@@ -10,7 +10,7 @@ in una libreria — inventarli produce un file che KiCad apre e che nessuno puo'
 fabbricare. Le 155 librerie sono li'; questo modulo le usa.
 
 **Perche' un sottoprocesso.** `import pcbnew` funziona soltanto dentro
-l'interprete che KiCad si porta dietro. Nel Python di Sigma Studio non esiste e
+l'interprete che KiCad si porta dietro. Nel Python di SigmaStudioAI non esiste e
 non si puo' installare. Ogni chiamata qui lancia `pcbnew_worker.py` con
 quell'interprete, gli passa un comando in JSON e ne rilegge una riga JSON — la
 stessa forma che `kicad_cli.py` usa gia' per la riga di comando.
@@ -40,7 +40,7 @@ log = get_logger(__name__)
 
 MARCATORE = "@@SIGMA_JSON@@"
 
-#: Un KiCad che si pianta non deve appendere Sigma Studio. La ricerca su 155
+#: Un KiCad che si pianta non deve appendere SigmaStudioAI. La ricerca su 155
 #: librerie e' l'operazione piu' lenta e sta ampiamente dentro questo limite.
 TIMEOUT = 120
 

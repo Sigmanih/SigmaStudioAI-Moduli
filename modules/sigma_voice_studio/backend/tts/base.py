@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/tts/base.py — Neural TTS Engine Contract
-# Sigma Studio v8 — Voice Synthesis Sub-package
+# SigmaStudioAI v8 — Voice Synthesis Sub-package
 # ==============================================================================
 """Base class and WAV helpers shared by every speech synthesis engine.
 

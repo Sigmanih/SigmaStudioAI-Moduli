@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/training/code_exec.py — Verifica per esecuzione delle suite di codice
-# Sigma Studio v7 — Training Lab Sub-package
+# SigmaStudioAI v7 — Training Lab Sub-package
 # ==============================================================================
 """Esegue i test unitari ufficiali di HumanEval e MBPP sul codice generato.
 

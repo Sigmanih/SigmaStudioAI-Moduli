@@ -1,6 +1,6 @@
 # ==============================================================================
 # core/modules/sigma_network_lab/handlers.py — Network Lab Backend Handlers
-# Sigma Studio — Web Search, HTTP Request Builder, DNS Diagnostics & Ping
+# SigmaStudioAI — Web Search, HTTP Request Builder, DNS Diagnostics & Ping
 # ==============================================================================
 import asyncio
 import json
@@ -158,7 +158,7 @@ async def execute_web_search(request: Request):
     def _scrape_wikipedia(q: str, limit: int) -> List[Dict[str, str]]:
         encoded = urllib.parse.quote(q)
         url = f"https://it.wikipedia.org/w/api.php?action=opensearch&search={encoded}&limit={limit}&namespace=0&format=json"
-        req = urllib.request.Request(url, headers={"User-Agent": "SigmaStudio-NetworkLab/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "SigmaStudioAI-NetworkLab/1.0"})
         with urllib.request.urlopen(req, timeout=8) as resp:
             data = json.loads(resp.read().decode("utf-8"))
         items = []
@@ -245,7 +245,7 @@ async def execute_http_request(request: Request):
 
     # Default User-Agent if not set
     if not any(k.lower() == "user-agent" for k in headers):
-        headers["User-Agent"] = "SigmaStudio-HTTPClient/1.0 (Postman-Ready)"
+        headers["User-Agent"] = "SigmaStudioAI-HTTPClient/1.0 (Postman-Ready)"
 
     def _do_http():
         req = urllib.request.Request(url, data=encoded_body, headers=headers, method=method)

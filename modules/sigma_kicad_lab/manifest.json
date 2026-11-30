@@ -12,7 +12,7 @@
   "sidebarCategory": "Infrastruttura & Sistema",
   "description": "Laboratorio PCB con KiCad 10: apertura progetti, lettura di schede e pad, piazzamento a ricottura simulata, instradamento delle piste, via e footprint, dimensionamento IPC-2221, verifica DRC/ERC ed export Gerber. Si usa a mano dalla scheda oppure affidando i task al team di agenti.",
   "author": "Sigma Core Team",
-  "repository": "https://github.com/Sigmanih/SigmaStudio-Moduli",
+  "repository": "https://github.com/Sigmanih/SigmaStudioAI-Moduli",
   "branch": "main",
   "path": "modules/sigma_kicad_lab",
   "tags": [
