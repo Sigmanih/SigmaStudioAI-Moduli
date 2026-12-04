@@ -575,8 +575,10 @@ def verify_solution(case: CodingCase, solution: str, *, timeout=5) -> dict:
 def verify_corpus() -> list[dict]:
     results = []
     for case in coding_cases():
-        reference = verify_solution(case, case.reference)
-        mutant = verify_solution(case, case.mutant)
+        # Il tetto pieno: sotto carico l'avvio dell'interprete su Windows passa i 5 s, e
+        # un riferimento giusto risultava «timeout» a caso. Qui si certifica, non si gara.
+        reference = verify_solution(case, case.reference, timeout=10)
+        mutant = verify_solution(case, case.mutant, timeout=10)
         results.append({"id": case.id, "split": case.split, "reference": reference,
                         "mutant": mutant, "reference_sha256": hashlib.sha256(case.reference.encode()).hexdigest(),
                         "checks_sha256": hashlib.sha256(case.checks.encode()).hexdigest()})
