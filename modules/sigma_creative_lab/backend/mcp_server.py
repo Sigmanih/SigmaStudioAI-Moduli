@@ -319,7 +319,22 @@ class CreativeMCPServer(BaseMCPServer):
         except Exception as exc:
             log.warning(f"[CreativeMCPServer] Registrazione tool video non riuscita: {exc}")
 
+        from .books.tools import SCHEMAS as BOOK_SCHEMAS, execute as execute_book
+        for schema in BOOK_SCHEMAS:
+            declaration = schema["function"]
+            name = declaration["name"]
+            self.register_tool(
+                name=name, description=declaration["description"],
+                input_schema=declaration["parameters"],
+                handler=lambda _name=name, **kwargs: execute_book(_name, kwargs),
+                safety=SAFE, category="books",
+            )
+
     def _init_resources(self):
+        from .books.tools import workflow as book_workflow
+        self.register_resource(uri="creative://books/workflow", name="Scrittura e revisione dei libri",
+                               description="Ciclo editoriale riprendibile, versioni e limiti dei controlli",
+                               mime_type="text/markdown", handler=lambda _uri: book_workflow())
         from core.modules.sigma_creative_lab.creative_skills import SKILLS, skill_catalog
         self.register_resource(uri="creative://skills", name="Skill Creative", description="Contratti e istruzioni delle skill creative",
                                mime_type="application/json", handler=lambda: {"success": True, "skills": skill_catalog(True)})

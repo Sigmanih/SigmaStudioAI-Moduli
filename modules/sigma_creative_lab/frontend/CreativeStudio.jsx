@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback, Suspense, lazy } from 'react';
-import { Wand2, Edit3, Box, Hexagon, Layers, Workflow, Cpu, X, RefreshCw, Palette, Library } from 'lucide-react';
+import { Wand2, Edit3, Box, Hexagon, Layers, Workflow, Cpu, X, RefreshCw, Palette, Library, BookOpen } from 'lucide-react';
 import { useApp } from '../../contexts/AppContext';
 import TabHeader from '../../components/common/TabHeader';
 import GeneratePanel from './Generate/GeneratePanel';
@@ -16,6 +16,7 @@ import { useCreativeModels } from './useCreativeModels';
 
 // Lazy load 3D viewport
 const Viewport3D = lazy(() => import('./Viewport3D/Viewport3D'));
+const BookStudio = lazy(() => import('./Books/BookStudio'));
 
 const VIEWS = [
   { id: 'generate', label: '2D Generator', icon: Wand2, badge: 'SDXL' },
@@ -25,6 +26,7 @@ const VIEWS = [
   { id: 'materials', label: 'Materiali PBR', icon: Layers, badge: 'TEXTURE' },
   { id: 'pipeline', label: 'Pipeline Nodi', icon: Workflow, badge: 'COMFY' },
   { id: 'models', label: 'Modelli AI', icon: Cpu, badge: 'DIFFUSION' },
+  { id: 'books', label: 'Libri', icon: BookOpen },
 ];
 
 export default function CreativeStudio() {
@@ -167,6 +169,8 @@ export default function CreativeStudio() {
   // Render main canvas for active view
   const renderCanvas = () => {
     switch (activeView) {
+      case 'books':
+        return <Suspense fallback={<p>Caricamento libri…</p>}><BookStudio /></Suspense>;
       case 'generate':
         return (
           <GeneratePanel
@@ -250,22 +254,23 @@ export default function CreativeStudio() {
     else setStudioError('I video si aprono dal modulo autonomo Film e manga.');
   };
   return <div className="creative-studio cs-workspace" data-theme={theme} data-agent-component="CreativeStudio" data-agent-id="creative-studio">
-    <TabHeader icon={Palette} title="Immagini" description={`${stats.total ?? assets.length} creazioni nella tua libreria`}
+    <TabHeader icon={activeView === 'books' ? BookOpen : Palette} title={activeView === 'books' ? 'Libri' : 'Immagini'} description={activeView === 'books' ? 'Scrittura, lettura e revisione del manoscritto' : `${stats.total ?? assets.length} creazioni nella tua libreria`}
       tabs={[
         { id: 'generate', label: 'Immagini', icon: Wand2, views: ['generate', 'edit'] },
         { id: '3d', label: '3D e materiali', icon: Box, views: ['3d', 'mesh', 'materials'] },
         { id: 'models', label: 'Modelli e skill', icon: Cpu, views: ['models', 'pipeline'] },
+        { id: 'books', label: 'Libri', icon: BookOpen, views: ['books'] },
       ].map(v => ({ id: v.id, label: v.label, icon: v.icon, active: v.views.includes(activeView), onClick: () => setActiveView(v.id) }))}
       actions={<div className="cs-workspace-actions">
         <button className="cs-secondary-button" aria-expanded={libraryOpen} onClick={() => setLibraryOpen(v => !v)}><Library size={15} /> Libreria</button>
         <button className="cs-icon-button" aria-label="Aggiorna Creative" onClick={refreshAll}><RefreshCw size={16} /></button>
       </div>} />
-    <nav className="cs-context-tools" aria-label="Operazioni creative">{VIEWS.filter(v => ['generate', 'edit'].includes(activeView) ? ['generate', 'edit'].includes(v.id) : ['3d', 'mesh', 'materials'].includes(activeView) ? ['3d', 'mesh', 'materials'].includes(v.id) : ['models', 'pipeline'].includes(v.id)).map(v => <button key={v.id} className="cs-choice" aria-pressed={activeView === v.id} onClick={() => setActiveView(v.id)}><v.icon size={15} />{v.label}</button>)}</nav>
+    {activeView !== 'books' && <nav className="cs-context-tools" aria-label="Operazioni creative">{VIEWS.filter(v => ['generate', 'edit'].includes(activeView) ? ['generate', 'edit'].includes(v.id) : ['3d', 'mesh', 'materials'].includes(activeView) ? ['3d', 'mesh', 'materials'].includes(v.id) : ['models', 'pipeline'].includes(v.id)).map(v => <button key={v.id} className="cs-choice" aria-pressed={activeView === v.id} onClick={() => setActiveView(v.id)}><v.icon size={15} />{v.label}</button>)}</nav>}
     {(error || studioError) && <div className="cs-studio-error" role="alert"><span>{error || studioError}</span><button className="cs-icon-button" aria-label="Chiudi messaggio" onClick={() => { clearError(); setStudioError(''); }}><X size={16} /></button></div>}
     {busy && <div className="cs-task-status" role="status" aria-live="polite"><span className="cs-status-dot" /><strong>{busy.label}</strong><span>{busy.message || 'Attendo il risultato dal modello…'}</span></div>}
     <input ref={uploadInputRef} type="file" accept="image/*" hidden onChange={e => { const file = e.target.files?.[0]; if (file) handleUpload(file); e.target.value = ''; }} />
     <div className="cs-workbench">
-      {libraryOpen && <AssetLibrary assets={assets} selectedAsset={selectedAsset} busy={!!busy} onSelect={setSelectedAsset} onOpen={openAsset} onUpload={() => uploadInputRef.current?.click()} onDelete={handleDelete} onClose={() => setLibraryOpen(false)} />}
+      {libraryOpen && activeView !== 'books' && <AssetLibrary assets={assets} selectedAsset={selectedAsset} busy={!!busy} onSelect={setSelectedAsset} onOpen={openAsset} onUpload={() => uploadInputRef.current?.click()} onDelete={handleDelete} onClose={() => setLibraryOpen(false)} />}
       <main className="cs-workspace-main" aria-label={VIEWS.find(v => v.id === activeView)?.label || 'Creative'}>{renderCanvas()}</main>
     </div>
   </div>;

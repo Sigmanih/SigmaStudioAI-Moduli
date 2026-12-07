@@ -9,6 +9,10 @@
     {
       "id": "video_studio",
       "name": "Film e manga"
+    },
+    {
+      "id": "book_studio",
+      "name": "Libri"
     }
   ],
   "sidebarLabel": "Creative Lab",

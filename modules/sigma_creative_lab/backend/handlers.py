@@ -85,6 +85,9 @@ def register_routes(app=None) -> None:
     from .video.character_routes import GET_ROUTES as CHARACTER_GET, POST_ROUTES as CHARACTER_POST
     get_routes.update(CHARACTER_GET)
     post_routes.update(CHARACTER_POST)
+    from .books.routes import GET_ROUTES as BOOK_GET, POST_ROUTES as BOOK_POST
+    get_routes.update(BOOK_GET)
+    post_routes.update(BOOK_POST)
 
     # Bind to FastAPIHandlerAdapter if present in runtime
     try:
@@ -116,12 +119,18 @@ def register_mcp(mcp_hub) -> None:
 
 
 def register_harness_tools() -> list[str]:
-    """Registra i tool del Video Studio e i ruoli cinematografici nell'Agent Harness."""
+    """Registra strumenti e ruoli creativi senza dipendenze verso l'alto."""
+    registered = []
     try:
         from .video import tools as video_tools
-        registered = video_tools.registra()
-        log.info(f'[sigma_creative_lab] {len(registered)} tool video e {len(video_tools.VIDEO_ROLES)} ruoli cinematografici registrati.')
-        return registered
+        video_registered = video_tools.registra()
+        registered.extend(video_registered)
+        log.info(f'[sigma_creative_lab] {len(video_registered)} tool video e {len(video_tools.VIDEO_ROLES)} ruoli cinematografici registrati.')
     except Exception as e:
         log.warning(f'[sigma_creative_lab] Errore registrazione tool video harness: {e}')
-        return []
+    try:
+        from .books import tools as book_tools
+        registered.extend(book_tools.register())
+    except Exception as e:
+        log.warning(f'[sigma_creative_lab] Errore registrazione tool libri harness: {e}')
+    return registered
